@@ -80,8 +80,3 @@ pip install -r requirements.txt
 python sample.py --n 16 --seed 0 --out samples.png
 ```
 
-## Known gaps
-
-- Training code for the pairwise-distance run is not included, only its checkpoint. The notebook trains the standard-deviation version.
-- `n_experts` in `EnergyModel` has no effect: the expert layer it controlled is commented out.
-- Notebooks and `gan/` scripts use Kaggle paths. Most per-epoch images were removed from the 200-epoch notebook to keep it small.
